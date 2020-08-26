@@ -1,5 +1,3 @@
-# Initial Features
-
 The project will have a simple Django admin interface. The organizer can login to the admin dashboard and add the value in the Data Models. There will be some simple pages to enable the automation we wan
 
 ## Social Media Integration
