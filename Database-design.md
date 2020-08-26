@@ -1,4 +1,4 @@
-# Database design
+## Database design
 
 ![database model](https://github.com/HydPy/meetup-manager/blob/master/ermodel.png)
 
