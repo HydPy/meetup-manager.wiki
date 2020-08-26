@@ -1,5 +1,3 @@
-## Database design
-
 ![database model](https://github.com/HydPy/meetup-manager/blob/master/ermodel.png)
 
 The above picture shows the Entity Relationship diagram. Here's how the sample data would look like:
